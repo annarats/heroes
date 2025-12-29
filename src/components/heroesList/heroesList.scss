@@ -1,0 +1,21 @@
+.list-enter {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+}
+
+.list-enter-active {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    transition: opacity 300ms ease, transform 300ms ease;
+}
+
+.list-exit {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.list-exit-active {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.95);
+    transition: opacity 300ms ease, transform 300ms ease;
+}
