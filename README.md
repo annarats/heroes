@@ -3,10 +3,6 @@
 Административная панель для управления списком героев.  
 Проект реализует CRUD-логику с имитацией бэкенда и централизованным управлением состоянием через Redux.
 
-## Demo
-
-Live version: https://your-demo-link.com
-
 ## Project Description
 
 Приложение позволяет:
@@ -95,7 +91,7 @@ npm start
 
 демонстрации архитектуры frontend-приложения
 
-👤 Author
+## Author
 
 Anna Kolovertnykh
 Frontend Developer
